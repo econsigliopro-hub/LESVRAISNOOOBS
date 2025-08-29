@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Les Vrais Noobs</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="apple-touch-icon" href="logo.png" />
+  <link rel="icon" href="logo.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <img src="logo.png" alt="Logo" class="logo" />
+    <h1 class="title">Les Vrais Noobs</h1>
+    <p class="tagline">Tour par tour • Simple • Animé</p>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>1) Ajoute les joueurs</h2>
+      <div class="row">
+        <input id="playerInput" type="text" placeholder="ex : Alice, Bob, Chloé" />
+        <button class="btn primary" id="savePlayersBtn">Valider</button>
+      </div>
+      <div id="players" class="chips"></div>
+    </section>
+
+    <section class="panel">
+      <h2>2) Choisis une catégorie</h2>
+      <div id="categories" class="grid"></div>
+    </section>
+
+    <section class="panel card-area">
+      <div class="turn">Au tour de : <span id="turnName">—</span></div>
+      <div class="card" id="card">Sélectionne une catégorie pour commencer</div>
+      <div class="row btn-row">
+        <button class="btn ghost" id="refuseBtn">Refuser</button>
+        <button class="btn primary big" id="nextBtn">Suivant</button>
+      </div>
+      <div class="note">Refuser = 2 à 7 gorgées 🍻 • Toujours <b>consentement</b> et respect ✨</div>
+    </section>
+  </main>
+
+  <footer class="footer">© Les Vrais Noobs — Amusez‑vous, restez cool.</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
